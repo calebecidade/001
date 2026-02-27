@@ -1,0 +1,7 @@
+{
+  "name": "Remix: Congresso Nacional de Trânsito - Feira de Santana",
+  "description": "Landing page oficial do Congresso Nacional de Trânsito em Feira de Santana. O trânsito muda quando você muda.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
